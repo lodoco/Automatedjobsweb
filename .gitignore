@@ -1,0 +1,23 @@
+# Carpetas de assets externos de Framer
+framerusercontent.com/
+events.framer.com/
+framer.com/
+www.framer.com/
+login.framer.com/
+updates.framer.com/
+
+# Sistema
+.DS_Store
+*.log
+
+# Desarrollo
+validation_report.json
+*.pyc
+__pycache__/
+
+# Temporales
+*.tmp
+*.bak
+
+# Node
+node_modules/
